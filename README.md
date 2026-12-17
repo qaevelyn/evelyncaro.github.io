@@ -12,8 +12,8 @@ Series III — Practice & Method (4). The disciplines the corpus runs on: the le
 
 Series IV — The Record Itself. Record Changelog — every post-publication change, appended-only, nothing retro-edited. White Paper Tracker — the complete corpus map.
 
-The Fleet — 7 ships
-Ship	What it proves
+The Fleet — 14 ships
+Ship 7, What it proves
 1 — DeepSeek RAG (local rebuild)	Recovery from losing one
 2 — IBM Granite Agentic RAG	Agency: retrieval plus action
 3 — IBM Granite Standard RAG	The pattern is portable
